@@ -19,8 +19,10 @@
             "isInput": true
         }
     ],
-     "SubRoutes": [
-        "Read",
-        "Insert"
-    ]
+    "Secured": {
+        "SubRoutes": [
+            "Read",
+            "Insert"
+        ]
+    }
 }

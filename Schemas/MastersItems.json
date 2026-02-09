@@ -36,7 +36,6 @@
             "type": "number",
             "isInput": true
         }
-        
     ],
     "data": [],
     "Vertical": [
@@ -75,10 +74,11 @@
             "type": "number",
             "isInput": true
         }
-        
     ],
-     "SubRoutes": [
-        "Read",
-        "Insert"
-    ]
+    "Secured": {
+        "SubRoutes": [
+            "Read",
+            "Insert"
+        ]
+    }
 }
