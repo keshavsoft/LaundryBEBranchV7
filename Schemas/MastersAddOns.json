@@ -14,7 +14,7 @@
             "unique": false,
             "type": "number",
             "isInput": true
-        } 
+        }
     ],
     "data": [],
     "Vertical": [
@@ -31,10 +31,12 @@
             "unique": false,
             "type": "number",
             "isInput": true
-        } 
+        }
     ],
-     "SubRoutes": [
-        "Read",
-        "Insert"
-    ]
+    "Secured": {
+        "SubRoutes": [
+            "Read",
+            "Insert"
+        ]
+    }
 }
